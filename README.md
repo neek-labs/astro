@@ -463,7 +463,7 @@ To verify normal loading:
 7. Check poor-weather and missing-target nights, `No reliable window`, cross-midnight windows, and 12-hour target peak times.
 8. Use the keyboard to open and close both nightly cards and nested target reasoning.
 9. In the browser network panel, confirm neither Astropheric nor the Clear Dark Sky chart is requested on initial load.
-10. Open Astropheric, confirm the Alberta Star Party forecast loads by default, try all three location buttons, then close and reopen it without a second script request.
+10. Open Astropheric, confirm the Calgary forecast loads by default, try all three location buttons, then close and reopen it without a second script request.
 11. Open Clear Dark Sky, confirm its chart loads once and its link opens the Calgary forecast in a new tab.
 12. Simulate or block each third-party request and confirm its panel shows an error while the main planner remains usable.
 13. Check the page at a narrow mobile width and confirm cards, nested disclosures, panels, buttons, embeds, and charts do not overflow.

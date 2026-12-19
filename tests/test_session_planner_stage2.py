@@ -210,12 +210,12 @@ def test_summer_no_astronomical_night_is_reported() -> None:
     assert darkness_summary(points)["astronomicalNightOccurs"] is False
 
 
-def test_star_party_location_is_configured() -> None:
+def test_calgary_location_is_configured() -> None:
     location = config()["location"]
-    assert location["name"] == "Alberta Star Party — A Stones Throw Campground"
-    assert location["latitude"] == 50.5974
-    assert location["longitude"] == -112.8299
-    assert location["elevationMeters"] == 916
+    assert location["name"] == "Calgary, Alberta"
+    assert location["latitude"] == 51.12
+    assert location["longitude"] == -114.11
+    assert location["elevationMeters"] == 1100
 
 
 def test_darkness_warning_uses_the_configured_location_name() -> None:

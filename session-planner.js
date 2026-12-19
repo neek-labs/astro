@@ -27,7 +27,7 @@
   };
   let astrosphericScriptPromise = null;
   let astrosphericInitialized = false;
-  let selectedAstrosphericLocationKey = "stones";
+  let selectedAstrosphericLocationKey = "calgary";
   let clearDarkSkyLoaded = false;
 
   document.addEventListener("DOMContentLoaded", () => {
